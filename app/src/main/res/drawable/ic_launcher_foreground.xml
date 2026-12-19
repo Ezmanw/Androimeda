@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A phone inside a phone. -->
+    <path android:fillColor="@color/ic_fg"
+        android:pathData="M40,30h28a6,6 0,0 1,6 6v36a6,6 0,0 1,-6 6h-28a6,6 0,0 1,-6 -6v-36a6,6 0,0 1,6 -6z"/>
+    <path android:fillColor="@color/ic_bg"
+        android:pathData="M44,36h20a3,3 0,0 1,3 3v30a3,3 0,0 1,-3 3h-20a3,3 0,0 1,-3 -3v-30a3,3 0,0 1,3 -3z"/>
+    <path android:fillColor="@color/ic_fg"
+        android:pathData="M48,44h12a2,2 0,0 1,2 2v18a2,2 0,0 1,-2 2h-12a2,2 0,0 1,-2 -2v-18a2,2 0,0 1,2 -2z"/>
+</vector>
